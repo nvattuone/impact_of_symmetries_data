@@ -4,7 +4,9 @@ This repository contains the datasets used in the paper:
 
 **Impact of the Symmetries of Colour Space on Perceptual and Categorical Chromatic Experiments**
 
-The purpose of this repository is simply to make the experimental data publicly available and facilitate reproducibility and further analyses by other researchers.
+
+The data were digitized from the experiments reported by Danilova and Mollon (2010) and are made publicly available here to facilitate reproducibility and further analyses of the relationship between discrimination minima and colour categories.
+
 
 ## Contents
 
@@ -23,8 +25,9 @@ The relationship between these datasets is illustrated in Figure 2 of the paper,
 ## Citation
 
 If you use these data, please cite:
+- Danilova, M. V., & Mollon, J. D. (2010). *Parafoveal colour discrimination: A chromaticity locus of enhanced discrimination*. Journal of Vision, 10(1), 4.
 
-> Vattuone, N. and Samengo, I. *Impact of the Symmetries of Colour Space on Perceptual and Categorical Chromatic Experiments*. 
+- Vattuone, N. and Samengo, I. *Impact of the Symmetries of Colour Space on Perceptual and Categorical Chromatic Experiments*. 
 
 ## Contact
 
