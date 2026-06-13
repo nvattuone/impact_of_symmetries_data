@@ -8,17 +8,18 @@ The purpose of this repository is simply to make the experimental data publicly 
 
 ## Contents
 
-TImpact of the Symmetries of Colour Space on Perceptual and Categorical Chromatic Experiments
+
 
 The purpose of this repository is to make the experimental data publicly available and facilitate reproducibility and further analyses by other researchers.
 
-Contents
-datos1.dat – datos5.dat: discrimination parabola data measured along the five lines oriented at 45° in colour space.
-Posicion_minimos.dat: positions of the minima of the discrimination parabolas.
-posicion_categoria.dat: positions of the focal colours (category centres).
-posicionrectas.dat: coordinates describing the lines along which the discrimination measurements were performed.
+- `datos1.dat` – `datos5.dat`: raw discrimination measurements obtained along five lines oriented at 45° in colour space. The measured discrimination thresholds vary approximately as a parabola along each line, giving rise to the discrimination curves shown in Figure 2 of the paper.
+- `Posicion_minimos.dat`: positions of the minima of these discrimination curves.
+- `posicion_categoria.dat`: positions of the focal colours (category centres).
+- `posicionrectas.dat`: coordinates of the five measurement lines along which the discrimination experiments were performed.
 
-The relationship between these datasets is illustrated in Figure 2 of the paper, where the locations of the discrimination minima and focal colours are represented within the experimental colour space.
+The relationship between these datasets is illustrated in Figure 2 of the paper, where the positions of the discrimination minima and the focal colours are represented within the experimental colour space.
+
+
 ## Citation
 
 If you use these data, please cite:
